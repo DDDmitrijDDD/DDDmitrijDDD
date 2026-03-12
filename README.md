@@ -1,6 +1,6 @@
 <div id="header" align="center">
-    <h1>Hi there, I'm  Dmitrij </h1>
-    <h3>Python Developer</h3>
+    <h1>Привет, я Дмитрий </h1>
+    <h3>Python разработчик</h3>
 </div>
 
 <div id="socials" align="center">
@@ -9,15 +9,15 @@
   </a>
 </div>
 
-### About me
-- 🌱 Currently developing Telegram bots in Python (Aiogram3)
-- 📝 I'm also learning HTML, CSS, and backend in Python.
-- 📄 Learn about my experience [CV](cv-link)
-- 📫 Contact me via Telegram: https://t.me/Omeshka8
+### Обо мне
+- 🌱 В настоящее время разрабатываю Telegram-ботов на Python (Aiogram3).
+- 📝 Я также изучаю HTML, CSS и Fastapi на Python
+- 📄 Узнайте о моем опыте [CV](cv-link)
+- 📫 Свяжитесь со мной через Telegram: https://t.me/Omeshka8
 
 ---
 
-### Languages and tools
+### Языки и инструменты
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" title="python" width="40" height="40"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg" title="git" width="40" height="40"/>&nbsp;
@@ -25,7 +25,7 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/openapi/openapi-original.svg" title="openapi" width="40" height="40"/>&nbsp;
 
 
-### My stat
+### Моя статистика
 
 <div id="stat" align="center">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DDDmitrijDDD&theme=github_dark" alt=""/>
