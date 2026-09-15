@@ -12,7 +12,7 @@
 ### Обо мне
 - 🌱 В настоящее время разрабатываю Telegram-ботов на Python (Aiogram3).
 - 📝 Я также изучаю HTML, CSS и Fastapi на Python
-- 📄 Узнайте о моем опыте [CV](cv-link)
+- 📄 Узнайте о моем опыте https://t.me/Developer_Dmitry_bot
 - 📫 Свяжитесь со мной через Telegram: https://t.me/Omeshka8
 
 ---
